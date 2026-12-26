@@ -1,15 +1,8 @@
-# 🚀 Awesome LLM Apps — Agent Engineering & Forward-Deployment PM Lab
+# 🚀 Awesome LLM Apps
 
 Hands-on AI agents and multi-agent systems built from the ground up to master **agentic architecture** through two complementary lenses:
 1. **Agentic Engineer:** Tool-calling loops, typed schemas, memory, RAG, and multi-agent orchestration across modern frameworks (`Agno`, `Pydantic AI`, `OpenAI Agents SDK`).
 2. **Forward-Deployment AI Product Manager (FD-PM):** Least-privilege tool scoping, source-of-truth grounding, latency/token economics, compliance guardrails, and offline eval gates.
-
-Inspired by [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) and organized to align directly with my GitHub agentic portfolio taxonomy:
-- 🔹 **[Single-Agent AI Applications (`simabani/single_agent_apps`)](https://github.com/simabani/single_agent_apps)**
-- 🔸 **[Multi-Agent AI Teams (`simabani/multi_agent_apps`)](https://github.com/simabani/multi_agent_apps)**
-- 📘 **[Pydantic AI Crash Course (`simabani/ai_agent_framework_crash_course`)](https://github.com/simabani/ai_agent_framework_crash_course)**
-
----
 
 ## 🗂️ Repository Architecture
 
