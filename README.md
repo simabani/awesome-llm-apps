@@ -44,7 +44,4 @@ awesome-llm-apps/
 ---
 
 ## 👩‍💻 Built by Sima Banijamali
-
-Staff AI Product Manager building governed enterprise AI agents and 0 → 1 AI products.
-
 [GitHub @simabani](https://github.com/simabani) · [LinkedIn](https://www.linkedin.com/in/simaban/) · [Portfolio & Talks](https://simabani.lovable.app/) · [1:1 PM Mentoring](https://topmate.io/simab)
