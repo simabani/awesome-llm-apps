@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & uv
+.venv/
+venv/
+ENV/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local DBs, caches, outputs
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+tmp/

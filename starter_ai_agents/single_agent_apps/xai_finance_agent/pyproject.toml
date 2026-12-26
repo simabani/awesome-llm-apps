@@ -1,0 +1,20 @@
+[project]
+name = "xai-finance-agent"
+version = "0.1.0"
+description = "Starter Single-Agent Financial Analyst powered by Agno, xAI Grok (with OpenAI/Gemini fallback), YFinance, and DuckDuckGo Search."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agno>=2.2.10",
+    "ddgs>=8.0.0",
+    "fastapi>=0.115.0",
+    "openai>=1.60.0",
+    "python-dotenv>=1.0.1",
+    "uvicorn>=0.34.0",
+    "yfinance>=0.2.54",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
