@@ -1,4 +1,4 @@
-# Parallel Drafting Team
+# ⚡ Parallel Drafting Team
 
 [All teams](../README.md)
 

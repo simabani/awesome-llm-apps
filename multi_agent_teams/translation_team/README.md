@@ -1,4 +1,4 @@
-# Translation Team
+# 🌍 Translation Team
 
 [All teams](../README.md)
 

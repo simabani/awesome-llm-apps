@@ -1,4 +1,4 @@
-# Content Team
+# ✍️ Content Team
 
 [All teams](../README.md)
 
