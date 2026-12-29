@@ -8,9 +8,17 @@
 
 ```mermaid
 flowchart LR
-  C([Customer]) --> T[Triage]
-  T -->|serious complaint| E[Escalation]
-  E --> A([Printed alert])
+  C(["😠 Customer"]) ==> T{{"🔀 Triage"}}
+  T -->|serious complaint| E["🚨 Escalation"]
+  E --> A(["📣 Printed alert"])
+  classDef person fill:#fde68a,stroke:#f59e0b,stroke-width:2px,color:#111
+  classDef lead fill:#c4b5fd,stroke:#7c3aed,stroke-width:3px,color:#111
+  classDef helper fill:#a7f3d0,stroke:#059669,stroke-width:2px,color:#111
+  classDef out fill:#bfdbfe,stroke:#2563eb,stroke-width:2px,color:#111
+  class C person
+  class T lead
+  class E helper
+  class A out
 ```
 
 ## Before shipping

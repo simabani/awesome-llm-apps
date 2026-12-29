@@ -2,9 +2,9 @@
 
 Several agents working on one job.
 
-| Team | Goal | Type |
-|---|---|---|
-| ✍️&nbsp;[Research&#8209;to&#8209;Article&nbsp;Team](./research_to_article_team) | Researches,&nbsp;writes&nbsp;and&nbsp;edits&nbsp;an&nbsp;article | Orchestrator |
-| ⚡&nbsp;[Creative&nbsp;Studio&nbsp;Agent](./creative_studio_agent) | Drafts&nbsp;in&nbsp;parallel,&nbsp;then&nbsp;picks&nbsp;or&nbsp;merges | Code-coordinated |
+<p align="center">
+<a href="./research_to_article_team"><img src="../assets/research_to_article.svg" alt="Research-to-Article Team: Researches, writes and edits an article" width="49%"></a>
+<a href="./creative_studio_agent"><img src="../assets/creative_studio.svg" alt="Creative Studio Agent: Drafts in parallel, then picks or merges" width="49%"></a>
+</p>
 
 **Rule of thumb:** start with a single agent. Add a team when tests show one agent cannot do the job, or when parts of it need separate permissions.

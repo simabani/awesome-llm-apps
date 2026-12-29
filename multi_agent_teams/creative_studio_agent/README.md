@@ -8,13 +8,21 @@
 
 ```mermaid
 flowchart LR
-  U([Request]) --> A[Draft 1]
-  U --> B[Draft 2]
-  U --> C[Draft 3]
-  A --> J[Judge or synthesizer]
+  U(["🧑 Request"]) ==> A["🎨 Draft 1"]
+  U ==> B["🎨 Draft 2"]
+  U ==> C["🎨 Draft 3"]
+  A --> J{{"⚖️ Judge or synthesizer"}}
   B --> J
   C --> J
-  J --> R([Result])
+  J ==> R(["🏆 Result"])
+  classDef person fill:#fde68a,stroke:#f59e0b,stroke-width:2px,color:#111
+  classDef lead fill:#c4b5fd,stroke:#7c3aed,stroke-width:3px,color:#111
+  classDef helper fill:#a7f3d0,stroke:#059669,stroke-width:2px,color:#111
+  classDef out fill:#bfdbfe,stroke:#2563eb,stroke-width:2px,color:#111
+  class U person
+  class A,B,C helper
+  class J lead
+  class R out
 ```
 
 ## Before shipping

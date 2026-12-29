@@ -8,10 +8,17 @@
 
 ```mermaid
 flowchart LR
-  U([User]) --> O[Orchestrator]
-  O <--> S[Spanish]
-  O <--> F[French]
-  O <--> G[German]
+  U(["🧑 You"]) ==> O{{"🧠 Orchestrator"}}
+  O <-.-> S["🇪🇸 Spanish"]
+  O <-.-> F["🇫🇷 French"]
+  O <-.-> G["🇩🇪 German"]
+  classDef person fill:#fde68a,stroke:#f59e0b,stroke-width:2px,color:#111
+  classDef lead fill:#c4b5fd,stroke:#7c3aed,stroke-width:3px,color:#111
+  classDef helper fill:#a7f3d0,stroke:#059669,stroke-width:2px,color:#111
+  classDef out fill:#bfdbfe,stroke:#2563eb,stroke-width:2px,color:#111
+  class U person
+  class O lead
+  class S,F,G helper
 ```
 
 ## Before shipping
