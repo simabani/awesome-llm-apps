@@ -1,45 +1,31 @@
 # 🚀 Awesome LLM Apps
 
-Hands-on AI agents and multi-agent systems built from the ground up to master **agentic architecture** through two complementary lenses:
+Hands-on AI agents and multi-agent systems built and studied to master **agentic architecture** through two complementary lenses:
 1. **Agentic Engineer:** Tool-calling loops, typed schemas, memory, RAG, and multi-agent orchestration across modern frameworks (`Agno`, `Pydantic AI`, `OpenAI Agents SDK`).
 2. **Forward-Deployment AI Product Manager (FD-PM):** Least-privilege tool scoping, source-of-truth grounding, latency/token economics, compliance guardrails, and offline eval gates.
 
-## 🗂️ Repository Architecture
+## 🗂️ Agent Library
 
-Every agent—whether **Starter** or **Advanced**—is categorized explicitly into **Single-Agent** vs. **Multi-Agent** so architectural complexity and orchestration trade-offs stay crystal clear:
+| Category | What's inside | Count |
+|---|---|---|
+| 🌱 [Starter Agents](./starter_ai_agents) | Foundations, one concept at a time | 13, plus 1 in progress |
+| 🤝 [Multi-agent Teams](./multi_agent_teams) | Orchestrators, handoffs and parallel work | 5 |
+| ⚡ [Advanced Agents](./advanced_ai_agents) | Stateful, multi-step agents with evaluation gates | Coming later |
 
-```text
-awesome-llm-apps/
-├── starter_ai_agents/
-│   ├── single_agent_apps/      # Single ReAct / tool-calling loops, grounding & multimodal starters
-│   │   └── xai_finance_agent/  # [In Progress] Market data (YFinance) + Live Web Search financial analyst
-│   └── multi_agent_apps/       # Starter specialist handoffs, Researcher -> Planner & Mixture-of-Agents
-└── advanced_ai_agents/
-    ├── single_agent_apps/      # Deep autonomous loops, stateful memory, domain workflows
-    └── multi_agent_apps/       # Production multi-agent teams, routers, critique loops & benchmarks
-```
+## 🤝 Multi-agent Teams
+| Team | Goal | Key concept | Type |
+|---|---|---|---|
+| [Translation Team](./multi_agent_teams/translation_team) | Translate one message into several languages. | Agents as tools | Multi-agent, with an orchestrator |
+| [Customer Support Triage](./multi_agent_teams/support_triage_handoffs) | Route a customer to billing or technical support. | Handoffs | Multi-agent, a triage agent hands over control |
+| [Escalation Team](./multi_agent_teams/escalation_handoffs) | Escalate serious complaints with a reason, priority and customer ID. | Handoffs with required details | Multi-agent, a triage agent hands over control |
+| [Content Team](./multi_agent_teams/content_team) | Research, write and edit an article. | Manager and specialists | Multi-agent, with an orchestrator |
+| [Parallel Drafting Team](./multi_agent_teams/parallel_drafting_team) | Produce several drafts side by side, then pick or merge them. | Parallel runs | Multi-agent, coordinated by code |
 
----
+## 🌱 Starter Agents
+See the [full list](./starter_ai_agents).
 
-## 🌱 Starter AI Agents
-
-### 🔹 Single-Agent Apps (`starter_ai_agents/single_agent_apps/`)
-| Agent | Framework | Core Agentic Pattern | FD-PM Focus |
-| :--- | :--- | :--- | :--- |
-| **[xAI Finance Agent](./starter_ai_agents/single_agent_apps/xai_finance_agent)** *(Building)* | `Agno` + `YFinance` + `DDGS` | Dual-tool grounding (structured market API + unstructured web search) | Source-of-truth routing, provider fallback (`xAI` / `OpenAI` / `Gemini`), non-advisory guardrails & offline tests |
-
-### 🔸 Multi-Agent Apps (`starter_ai_agents/multi_agent_apps/`)
-*Coming next as we progress through starter handoffs and specialist teams.*
-
----
-
-## ⚡ Advanced AI Agents
-
-### 🔹 Single-Agent Apps (`advanced_ai_agents/single_agent_apps/`)
-*Planned after completing our starter agent series.*
-
-### 🔸 Multi-Agent Apps (`advanced_ai_agents/multi_agent_apps/`)
-*Planned after completing our starter agent series.*
+## Credits
+The OpenAI Agents SDK examples are adapted from [Shubham Saboo's awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps), under the Apache License 2.0.
 
 ---
 

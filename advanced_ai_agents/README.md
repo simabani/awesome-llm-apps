@@ -1,6 +1,6 @@
-# ⚡ Advanced AI Agents
+# Advanced Agents
 
-Production-grade autonomous single agents and orchestrated multi-agent workflows.
+Stateful, multi-step agents with evaluation gates. Nothing here yet.
 
-- **[`single_agent_apps/`](./single_agent_apps)** — Stateful, deep-research, and multi-step tool-executing single agents.
-- **[`multi_agent_apps/`](./multi_agent_apps)** — Multi-specialist enterprise teams with explicit coordination, critique loops, and evaluation gates.
+| Agent | Goal | Key concept | Type |
+|---|---|---|---|
