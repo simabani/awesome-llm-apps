@@ -1,6 +1,9 @@
 ![Awesome LLM Apps](./assets/banner.svg)
 
-Hands-on AI agents and multi-agent teams built with the `OpenAI Agents SDK`: small, practical examples of structured outputs, handoffs and multi-agent orchestration.
+## ⚠️ Terms of use
+This agent library is a personal side project that I build on my own.
+
+You're welcome to read it and learn from it, for **educational purposes only**. **Please don't reuse or sell my work without my written permission.** My writing, descriptions and code changes are © Sima Banijamali, all rights reserved. The original code they build on keeps its own license (see Credits).
 
 ## 🌱 Starter Agents
 | Agent | Goal |
@@ -18,12 +21,7 @@ Hands-on AI agents and multi-agent teams built with the `OpenAI Agents SDK`: sma
 | ⚡&nbsp;[Creative&nbsp;Studio&nbsp;Agent](./multi_agent_teams/creative_studio_agent) | Drafts&nbsp;in&nbsp;parallel,&nbsp;then&nbsp;picks&nbsp;or&nbsp;merges | Code-coordinated |
 
 ## ⚡ Advanced Agents
-None yet. Coming later.
-
-## ⚠️ Terms of use
-This agent library is a personal side project that I build on my own.
-
-You're welcome to read it and learn from it, for **educational purposes only**. **Please don't reuse or sell my work without my written permission.** My writing, descriptions and code changes are © Sima Banijamali, all rights reserved. The original code they build on keeps its own license (see Credits).
+Coming soon.
 
 ## Credits
 The OpenAI Agents SDK examples are adapted from [Shubham Saboo's awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps), under the Apache License 2.0.
