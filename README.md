@@ -8,7 +8,7 @@ Hands-on AI agents and multi-agent systems built and studied to master **agentic
 
 | Category | What's inside | Count |
 |---|---|---|
-| 🌱 [Starter Agents](./starter_ai_agents) | Foundations, one concept at a time | 13, plus 1 in progress |
+| 🌱 [Starter Agents](./starter_ai_agents) | Foundations, one concept at a time | 13 |
 | 🤝 [Multi-agent Teams](./multi_agent_teams) | Orchestrators, handoffs and parallel work | 5 |
 | ⚡ [Advanced Agents](./advanced_ai_agents) | Stateful, multi-step agents with evaluation gates | Coming later |
 
