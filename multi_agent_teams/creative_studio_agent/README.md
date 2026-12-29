@@ -1,4 +1,4 @@
-# ⚡ Creative Panel Studio Agent
+# ⚡ Creative Studio Agent
 
 [All teams](../README.md)
 
