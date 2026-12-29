@@ -21,7 +21,9 @@ Hands-on AI agents and multi-agent teams built with the `OpenAI Agents SDK`: sma
 None yet. Coming later.
 
 ## ⚠️ Terms of use
-These agents are for **educational purposes only**. My writing, descriptions and changes to the code are © Sima Banijamali, all rights reserved. **They may not be sold or used without my written permission.** The original code they are adapted from stays under its own license (see Credits).
+This agent library is a personal side project that I build on my own.
+
+You're welcome to read it and learn from it, for **educational purposes only**. **Please don't reuse or sell my work without my written permission.** My writing, descriptions and code changes are © Sima Banijamali, all rights reserved. The original code they build on keeps its own license (see Credits).
 
 ## Credits
 The OpenAI Agents SDK examples are adapted from [Shubham Saboo's awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps), under the Apache License 2.0.
