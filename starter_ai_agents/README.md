@@ -2,7 +2,7 @@
 
 Foundations, one concept at a time. The OpenAI Agents SDK examples live in my [crash course](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents).
 
-<p align="center">
+<p align="left">
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent"><img src="../assets/personal_assistant-mini.svg" alt="Personal Assistant: Answers everyday questions" width="160"></a>
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs"><img src="../assets/ticket_generator-mini.svg" alt="Support Ticket Generator: Turns a complaint into a support ticket" width="160"></a>
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs"><img src="../assets/review_analyst-mini.svg" alt="Product Review Analyst: Turns reviews into sentiment and ratings" width="160"></a>

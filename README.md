@@ -6,7 +6,7 @@ This agent library is a personal side project that I build on my own.
 You're welcome to read it and learn from it, for **educational purposes only**. **Please don't reuse or sell my work without my written permission.** My writing, descriptions and code changes are © Sima Banijamali, all rights reserved. The original code they build on keeps its own license (see Credits).
 
 ## 🌱 Starter Agents
-<p align="center">
+<p align="left">
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent"><img src="./assets/personal_assistant-mini.svg" alt="Personal Assistant: Answers everyday questions" width="160"></a>
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs"><img src="./assets/ticket_generator-mini.svg" alt="Support Ticket Generator: Turns a complaint into a support ticket" width="160"></a>
 <a href="https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs"><img src="./assets/review_analyst-mini.svg" alt="Product Review Analyst: Turns reviews into sentiment and ratings" width="160"></a>
@@ -15,13 +15,13 @@ You're welcome to read it and learn from it, for **educational purposes only**. 
 </p>
 
 ## 🤝 Multi-agent Teams
-<p align="center">
+<p align="left">
 <a href="./multi_agent_teams/research_to_article_team"><img src="./assets/research_to_article-mini.svg" alt="Research-to-Article Team: Researches, writes and edits an article" width="160"></a>
 <a href="./multi_agent_teams/creative_studio_agent"><img src="./assets/creative_studio-mini.svg" alt="Creative Studio Agent: Drafts in parallel, then picks or merges" width="160"></a>
 </p>
 
 ## ⚡ Advanced Agents
-<p align="center">
+<p align="left">
 <img src="./assets/advanced-mini.svg" alt="Advanced Agents: Something bigger is being assembled" width="160">
 </p>
 
