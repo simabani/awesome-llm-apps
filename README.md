@@ -1,8 +1,6 @@
 # 🚀 Awesome LLM Apps
 
-Hands-on AI agents and multi-agent systems built and studied to master **agentic architecture** through two complementary lenses:
-1. **Agentic Engineer:** Tool-calling loops, typed schemas, memory, RAG, and multi-agent orchestration with the `OpenAI Agents SDK`.
-2. **Forward-Deployment AI Product Manager (FD-PM):** Least-privilege tool scoping, source-of-truth grounding, latency/token economics, compliance guardrails, and offline eval gates.
+Hands-on AI agents and multi-agent teams built with the `OpenAI Agents SDK`: small, practical examples of structured outputs, handoffs and multi-agent orchestration.
 
 ## 🌱 Starter Agents
 | Agent | Goal |
