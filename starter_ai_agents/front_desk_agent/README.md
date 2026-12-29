@@ -9,10 +9,10 @@ flowchart LR
   C(["🧑 Customer"]) ==> F{{"🏢 Front Desk"}}
   F -.-> S["🤝 Send to a specialist"]
   F -.-> E["🚨 Escalate"]
-  classDef person fill:#fde68a,stroke:#f59e0b,stroke-width:2px,color:#111
-  classDef lead fill:#c4b5fd,stroke:#7c3aed,stroke-width:3px,color:#111
-  classDef helper fill:#a7f3d0,stroke:#059669,stroke-width:2px,color:#111
-  classDef out fill:#bfdbfe,stroke:#2563eb,stroke-width:2px,color:#111
+  classDef person fill:#e0e7ff,stroke:#6366f1,stroke-width:2px,color:#0a1128
+  classDef lead fill:#a78bfa,stroke:#6d28d9,stroke-width:3px,color:#0a1128
+  classDef helper fill:#22d3ee,stroke:#0e7490,stroke-width:2px,color:#0a1128
+  classDef out fill:#172554,stroke:#22d3ee,stroke-width:2px,color:#fff
   class C person
   class F lead
   class S,E helper
