@@ -1,21 +1,21 @@
-# 🚨 Escalation Team
+# 🔀 Customer Service Triage
 
-[All teams](../README.md)
+[All starter agents](../../README.md)
 
-**Goal:** Escalate serious complaints with a reason, priority and customer ID.
+**Goal:** Route a customer to billing or technical support.
 
-**Key concept:** Handoffs with required details
+**Key concept:** Handoffs
 
 **Type:** Multi-agent, a triage agent hands over control
 
 ```text
-Customer -> Triage -> Escalation agent (prints an alert)
+Customer -> Triage -> Billing or Technical specialist -> Customer
 ```
 
 ## Before shipping
-- No human is actually contacted. The alert is only printed.
-- Escalation rules live in the prompt, so they are guidance, not enforcement.
-- Take the customer ID from a login, not from the chat.
+- Test messages that involve both billing and a technical fault.
+- Give customers a route to a person.
+- Measure routing accuracy on real, labelled tickets.
 
 ## Run
 ```bash

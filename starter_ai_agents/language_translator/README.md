@@ -1,21 +1,21 @@
-# 🔀 Customer Support Triage
+# 🌍 Language Translator Agent
 
-[All teams](../README.md)
+[All starter agents](../README.md)
 
-**Goal:** Route a customer to billing or technical support.
+**Goal:** Translate one message into several languages.
 
-**Key concept:** Handoffs
+**Key concept:** Agents as tools
 
-**Type:** Multi-agent, a triage agent hands over control
+**Type:** Multi-agent, with an orchestrator
 
 ```text
-Customer -> Triage -> Billing or Technical specialist -> Customer
+User -> Orchestrator -> Spanish / French / German translators -> Orchestrator -> User
 ```
 
 ## Before shipping
-- Test messages that involve both billing and a technical fault.
-- Give customers a route to a person.
-- Measure routing accuracy on real, labelled tickets.
+- Does one agent translate well enough on its own? Compare before shipping.
+- Test unsupported languages and requests for several at once.
+- More agents mean more model calls, cost and delay.
 
 ## Run
 ```bash
