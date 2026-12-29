@@ -1,4 +1,4 @@
-# ⚡ Best-Draft Team
+# ⚡ Creative Panel Studio Agent
 
 [All teams](../README.md)
 
