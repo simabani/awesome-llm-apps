@@ -1,4 +1,4 @@
-![Awesome LLM Apps](./assets/banner.svg)
+![Awesome LLM Apps](./assets/galaxy.svg)
 
 ## ⚠️ Terms of use
 This agent library is a personal side project that I build on my own.
