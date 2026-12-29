@@ -4,8 +4,6 @@
 
 **Goal:** Escalate serious complaints with a reason, priority and customer ID.
 
-**Key concept:** Handoffs with required details
-
 **Type:** Multi-agent, a triage agent hands over control
 
 ```text

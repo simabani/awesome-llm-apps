@@ -4,8 +4,6 @@
 
 **Goal:** Translate one message into several languages.
 
-**Key concept:** Agents as tools
-
 **Type:** Multi-agent, with an orchestrator
 
 ```text

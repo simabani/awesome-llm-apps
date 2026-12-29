@@ -4,8 +4,6 @@
 
 **Goal:** Produce several drafts side by side, then pick or merge them.
 
-**Key concept:** Parallel runs
-
 **Type:** Multi-agent, coordinated by code
 
 ```text

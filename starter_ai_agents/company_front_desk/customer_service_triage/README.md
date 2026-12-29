@@ -4,8 +4,6 @@
 
 **Goal:** Route a customer to billing or technical support.
 
-**Key concept:** Handoffs
-
 **Type:** Multi-agent, a triage agent hands over control
 
 ```text

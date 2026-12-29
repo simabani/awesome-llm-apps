@@ -4,8 +4,6 @@
 
 **Goal:** Research, write and edit an article.
 
-**Key concept:** Manager and specialists
-
 **Type:** Multi-agent, with an orchestrator
 
 ```text
