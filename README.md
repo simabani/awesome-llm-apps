@@ -1,21 +1,21 @@
-# 🚀 Awesome LLM Apps
+![Awesome LLM Apps](./assets/banner.svg)
 
 Hands-on AI agents and multi-agent teams built with the `OpenAI Agents SDK`: small, practical examples of structured outputs, handoffs and multi-agent orchestration.
 
 ## 🌱 Starter Agents
 | Agent | Goal |
 |---|---|
-| 🙋 [Personal Assistant Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent) | Answer everyday questions |
-| 🎫 [Customer Support Ticket Generator Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turn a complaint into a ticket |
-| ⭐ [Product Review Analyst Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Reviews product sentiment and turns them into structured reviews and ratings |
-| 🌍 [Language Translator Agent](./starter_ai_agents/language_translator) | Translate a message into several languages |
-| 🏢 [Front Desk Agent](./starter_ai_agents/front_desk_agent) | Route customers to the right specialist and escalate serious complaints |
+| 🙋&nbsp;[Personal&nbsp;Assistant&nbsp;Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent) | Answers&nbsp;everyday&nbsp;questions |
+| 🎫&nbsp;[Customer&nbsp;Support&nbsp;Ticket&nbsp;Generator&nbsp;Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turns&nbsp;a&nbsp;complaint&nbsp;into&nbsp;a&nbsp;support&nbsp;ticket |
+| ⭐&nbsp;[Product&nbsp;Review&nbsp;Analyst&nbsp;Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turns&nbsp;reviews&nbsp;into&nbsp;sentiment&nbsp;and&nbsp;ratings |
+| 🌍&nbsp;[Language&nbsp;Translator&nbsp;Agent](./starter_ai_agents/language_translator) | Translates&nbsp;a&nbsp;message&nbsp;into&nbsp;several&nbsp;languages |
+| 🏢&nbsp;[Front&nbsp;Desk&nbsp;Agent](./starter_ai_agents/front_desk_agent) | Routes&nbsp;customers&nbsp;and&nbsp;escalates&nbsp;complaints |
 
 ## 🤝 Multi-agent Teams
 | Team | Goal | Type |
 |---|---|---|
-| ✍️ [Research-to-Article Team](./multi_agent_teams/research_to_article_team) | Research, write and edit an article. | Multi-agent, with an orchestrator |
-| ⚡ [Creative Studio Agent](./multi_agent_teams/creative_studio_agent) | Produce several drafts side by side, then pick or merge them. | Multi-agent, coordinated by code |
+| ✍️&nbsp;[Research&#8209;to&#8209;Article&nbsp;Team](./multi_agent_teams/research_to_article_team) | Researches,&nbsp;writes&nbsp;and&nbsp;edits&nbsp;an&nbsp;article | Orchestrator |
+| ⚡&nbsp;[Creative&nbsp;Studio&nbsp;Agent](./multi_agent_teams/creative_studio_agent) | Drafts&nbsp;in&nbsp;parallel,&nbsp;then&nbsp;picks&nbsp;or&nbsp;merges | Code-coordinated |
 
 ## ⚡ Advanced Agents
 None yet. Coming later.

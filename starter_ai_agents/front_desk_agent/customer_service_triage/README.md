@@ -6,8 +6,12 @@
 
 **Type:** Multi-agent, a triage agent hands over control
 
-```text
-Customer -> Triage -> Billing or Technical specialist -> Customer
+```mermaid
+flowchart LR
+  C([Customer]) --> T[Triage]
+  T -->|billing| B[Billing]
+  T -->|technical| S[Technical support]
+  T -->|general| A([Answers itself])
 ```
 
 ## Before shipping

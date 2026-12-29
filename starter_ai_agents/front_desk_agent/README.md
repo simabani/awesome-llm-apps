@@ -4,6 +4,13 @@
 
 **Goal:** Route customers to the right specialist and escalate serious complaints.
 
+```mermaid
+flowchart LR
+  C([Customer]) --> F[Front Desk]
+  F --> S[Send to a specialist]
+  F --> E[Escalate]
+```
+
 It comes in two versions:
 
 | Version | What it does |

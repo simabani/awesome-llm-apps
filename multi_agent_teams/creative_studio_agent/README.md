@@ -6,8 +6,15 @@
 
 **Type:** Multi-agent, coordinated by code
 
-```text
-Request -> several agents at once -> judge or synthesizer -> Result
+```mermaid
+flowchart LR
+  U([Request]) --> A[Draft 1]
+  U --> B[Draft 2]
+  U --> C[Draft 3]
+  A --> J[Judge or synthesizer]
+  B --> J
+  C --> J
+  J --> R([Result])
 ```
 
 ## Before shipping

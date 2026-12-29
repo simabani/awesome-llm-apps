@@ -6,8 +6,12 @@
 
 **Type:** Multi-agent, with an orchestrator
 
-```text
-User -> Orchestrator -> Spanish / French / German translators -> Orchestrator -> User
+```mermaid
+flowchart LR
+  U([User]) --> O[Orchestrator]
+  O <--> S[Spanish]
+  O <--> F[French]
+  O <--> G[German]
 ```
 
 ## Before shipping

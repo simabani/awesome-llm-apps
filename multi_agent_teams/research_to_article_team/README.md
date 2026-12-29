@@ -6,8 +6,13 @@
 
 **Type:** Multi-agent, with an orchestrator
 
-```text
-Request -> Orchestrator -> Research -> Writing -> Editing -> Article
+```mermaid
+flowchart LR
+  U([Request]) --> O[Orchestrator]
+  O <--> R[Research]
+  O <--> W[Writing]
+  O <--> E[Editing]
+  O --> A([Article])
 ```
 
 ## Before shipping

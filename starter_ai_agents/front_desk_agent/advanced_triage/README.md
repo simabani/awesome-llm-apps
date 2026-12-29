@@ -6,8 +6,11 @@
 
 **Type:** Multi-agent, a triage agent hands over control
 
-```text
-Customer -> Triage -> Escalation agent (prints an alert)
+```mermaid
+flowchart LR
+  C([Customer]) --> T[Triage]
+  T -->|serious complaint| E[Escalation]
+  E --> A([Printed alert])
 ```
 
 ## Before shipping
