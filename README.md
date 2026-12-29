@@ -4,28 +4,20 @@ Hands-on AI agents and multi-agent systems built and studied to master **agentic
 1. **Agentic Engineer:** Tool-calling loops, typed schemas, memory, RAG, and multi-agent orchestration with the `OpenAI Agents SDK`.
 2. **Forward-Deployment AI Product Manager (FD-PM):** Least-privilege tool scoping, source-of-truth grounding, latency/token economics, compliance guardrails, and offline eval gates.
 
-## 🗂️ Agent Library
-
-| Category | What's inside | Count |
-|---|---|---|
-| 🌱 [Starter Agents](./starter_ai_agents) | Foundations, one concept at a time | 5 |
-| 🤝 [Multi-agent Teams](./multi_agent_teams) | Orchestrators and parallel work | 2 |
-| ⚡ [Advanced Agents](./advanced_ai_agents) | Stateful, multi-step agents with evaluation gates | Coming later |
-
 ## 🌱 Starter Agents
-| Agent | Goal | Framework |
-|---|---|---|
-| 🙋 [Personal Assistant Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent) | Answer everyday questions | OpenAI Agents SDK |
-| 🎫 [Customer Support Ticket Generator Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turn a complaint into a ticket | OpenAI Agents SDK |
-| ⭐ [Product Review Analyst Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turn a review into ratings and points | OpenAI Agents SDK |
-| 🌍 [Language Translator Agent](./starter_ai_agents/language_translator) | Translate a message into several languages | OpenAI Agents SDK |
-| 🏢 Company Front Desk Agent: [Customer Service Triage](./starter_ai_agents/company_front_desk/customer_service_triage), [Advanced Triage](./starter_ai_agents/company_front_desk/advanced_triage) | Route customers to the right specialist and escalate serious complaints | OpenAI Agents SDK |
+| Agent | Goal |
+|---|---|
+| 🙋 [Personal Assistant Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/01_starter_agent) | Answer everyday questions |
+| 🎫 [Customer Support Ticket Generator Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turn a complaint into a ticket |
+| ⭐ [Product Review Analyst Agent](https://github.com/simabani/ai_agent_framework_crash_course/tree/main/openai_agents/02_structured_outputs) | Turn a review into ratings and points |
+| 🌍 [Language Translator Agent](./starter_ai_agents/language_translator) | Translate a message into several languages |
+| 🏢 Company Front Desk Agent: [Customer Service Triage](./starter_ai_agents/company_front_desk/customer_service_triage), [Advanced Triage](./starter_ai_agents/company_front_desk/advanced_triage) | Route customers to the right specialist and escalate serious complaints |
 
 ## 🤝 Multi-agent Teams
 | Team | Goal | Type |
 |---|---|---|
-| ✍️ [Content Team](./multi_agent_teams/content_team) | Research, write and edit an article. | Multi-agent, with an orchestrator |
-| ⚡ [Parallel Drafting Team](./multi_agent_teams/parallel_drafting_team) | Produce several drafts side by side, then pick or merge them. | Multi-agent, coordinated by code |
+| ✍️ [Research-to-Article Team](./multi_agent_teams/research_to_article_team) | Research, write and edit an article. | Multi-agent, with an orchestrator |
+| ⚡ [Best-Draft Team](./multi_agent_teams/best_draft_team) | Produce several drafts side by side, then pick or merge them. | Multi-agent, coordinated by code |
 
 ## ⚡ Advanced Agents
 None yet. Coming later.

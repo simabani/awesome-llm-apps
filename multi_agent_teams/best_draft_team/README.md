@@ -1,4 +1,4 @@
-# ⚡ Parallel Drafting Team
+# ⚡ Best-Draft Team
 
 [All teams](../README.md)
 

@@ -1,4 +1,4 @@
-# ✍️ Content Team
+# ✍️ Research-to-Article Team
 
 [All teams](../README.md)
 
