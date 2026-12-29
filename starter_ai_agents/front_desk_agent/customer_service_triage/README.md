@@ -1,6 +1,6 @@
 # 🔀 Customer Service Triage
 
-[All starter agents](../../README.md)
+[Front Desk Agent](../README.md)
 
 **Goal:** Route a customer to billing or technical support.
 

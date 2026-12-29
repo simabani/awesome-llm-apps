@@ -1,6 +1,6 @@
 # 🚨 Advanced Triage
 
-[All starter agents](../../README.md)
+[Front Desk Agent](../README.md)
 
 **Goal:** Escalate serious complaints with a reason, priority and customer ID.
 
